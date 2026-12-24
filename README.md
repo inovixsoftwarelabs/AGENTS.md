@@ -1,6 +1,6 @@
 # AGENTS.md
 
-A standardized instruction file maintained by Inovix Software Labs for AI coding agents. Place `AGENTS.md` in the root directory of each project repository so agents consistently follow `./requirements.md`, enforce the [Inovix Design System](https://www.google.com/search?q=https%3A%2F%2Finovix-design-system.onrender.com%2F), maintain live tracking files, and finish work to production quality.
+A standardized instruction file maintained by Inovix Software Labs for AI coding agents. Place `AGENTS.md` in the root directory of each project repository so agents consistently follow `./requirements.md`, enforce the [Inovix Design System](https://inovix-design-system.onrender.com/), maintain live tracking files, and finish work to production quality.
 
 ## Why This Exists
 
@@ -14,7 +14,7 @@ A standardized instruction file maintained by Inovix Software Labs for AI coding
 
 ## Quick Start
 
-1. Download or copy [AGENTS.md](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Finovixsoftwarelabs%2FAGENTS.md%2Fblob%2Fmain%2FAGENTS.md) into the root directory of your project repository (preserving the uppercase filename `AGENTS.md`).
+1. Download or copy [AGENTS.md](https://github.com/inovixsoftwarelabs/AGENTS.md/blob/main/AGENTS.md) into the root directory of your project repository (preserving the uppercase filename `AGENTS.md`).
 
    ```bash
    curl -o AGENTS.md https://raw.githubusercontent.com/inovixsoftwarelabs/AGENTS.md/main/AGENTS.md
@@ -29,7 +29,7 @@ A standardized instruction file maintained by Inovix Software Labs for AI coding
 When resolving decisions or conflicts, agents must follow this exact priority order:
 
 1. `./requirements.md` (functional scope, features, behavior, and acceptance criteria)
-2. [Inovix Design System](https://www.google.com/search?q=https%3A%2F%2Finovix-design-system.onrender.com%2F) (visual design, layout, components, tokens, typography, spacing, colors, states, and interaction patterns)
+2. [Inovix Design System](https://inovix-design-system.onrender.com/) (visual design, layout, components, tokens, typography, spacing, colors, states, and interaction patterns)
 3. Existing codebase conventions (architecture, folder structure, build tooling, and testing setup)
 4. Minimal custom fallback (only when a requirement is genuinely absent from the design system and strictly necessary to finish)
 
@@ -72,7 +72,7 @@ Agents operate in a repeating cycle until every requirement is complete and veri
 
 ## Design System Compliance & Non-Negotiable Rules
 
-- **Strict design system usage:** Agents must inspect the live [Inovix Design System](https://www.google.com/search?q=https%3A%2F%2Finovix-design-system.onrender.com%2F) docs before writing UI code and use only official tokens and component patterns. Custom additions are permitted only when completely uncovered by the design system and strictly required by `./requirements.md`, and must be documented in `./audit.md` under `Design System Exceptions`.
+- **Strict design system usage:** Agents must inspect the live [Inovix Design System](https://inovix-design-system.onrender.com/) docs before writing UI code and use only official tokens and component patterns. Custom additions are permitted only when completely uncovered by the design system and strictly required by `./requirements.md`, and must be documented in `./audit.md` under `Design System Exceptions`.
 - **No premature stops:** Do not stop after scaffolding, a partial pass, or a first green build if any requirement remains incomplete or unverified.
 - **No fabricated verification:** Only mark items `[x]` or tests as passing after actually running and observing passing results.
 - **Keep code clean and minimal:** Avoid dead code, unused imports, placeholder data where real wiring is required, and unrequested speculative features.
@@ -83,12 +83,12 @@ Agents operate in a repeating cycle until every requirement is complete and veri
 An agent may stop only when all of the following hold:
 
 - Every requirement in `./requirements.md` is implemented and checked off (`[x]`) in `./progress.md`.
-- Every UI element strictly adheres to [Inovix Design System](https://www.google.com/search?q=https%3A%2F%2Finovix-design-system.onrender.com%2F), with any unavoidable gaps justified in `./audit.md`.
+- Every UI element strictly adheres to [Inovix Design System](https://inovix-design-system.onrender.com/), with any unavoidable gaps justified in `./audit.md`.
 - Build, lint/typecheck, and test suites pass with zero unresolved failures.
 - All discovered bugs are fixed and re-verified, with `./audit.md` showing clean sign-off across all active roles.
 - `./progress.md` and `./audit.md` accurately reflect the final repository state.
 
 ## Reference Links
 
-- Repository: [inovixsoftwarelabs/AGENTS.md](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Finovixsoftwarelabs%2FAGENTS.md)
-- Design System: [Inovix Design System](https://www.google.com/search?q=https%3A%2F%2Finovix-design-system.onrender.com%2F)
+- Repository: [inovixsoftwarelabs/AGENTS.md](https://github.com/inovixsoftwarelabs/AGENTS.md)
+- Design System: [Inovix Design System](https://inovix-design-system.onrender.com/)
