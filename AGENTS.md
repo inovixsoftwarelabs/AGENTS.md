@@ -1,4 +1,4 @@
-# agents.md
+# AGENTS.md
 
 ## 1. Prime Directive & Goal
 Your objective is to fully satisfy every requirement in `./requirements.md` while strictly conforming to the Inovix Design System (`https://inovix-design-system.onrender.com/`). Do not stop, summarize early, or hand work back partially complete. Continue executing the build, test, audit, and fix loop until every requirement is implemented, verified, and free of known defects.
